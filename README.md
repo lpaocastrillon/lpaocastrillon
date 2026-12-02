@@ -2,7 +2,7 @@
 
 ### Senior Frontend Engineer | React.js • Next.js • TypeScript
 
-I am a **Frontend Developer with 8+ years of experience** specializing in building modern, fast, and scalable web applications. Passionate about clean code, intuitive UI/UX, and web performance optimization.
+I am a **Frontend Developer with 7+ years of experience** specializing in building modern, fast, and scalable web applications. Passionate about clean code, intuitive UI/UX, and web performance optimization.
 
 📍 **Based in:** Malta (EU) | ⏰ **Timezone Flexibility:** CEST / US Time Zones (Remote)
 
